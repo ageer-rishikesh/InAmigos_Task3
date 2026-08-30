@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wayfinder — Learn to Read the Sky</title>
+<meta name="description" content="Online courses in naked-eye astronomy, celestial navigation, and astrophotography. No telescope required to start.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,300;0,400;0,600;1,400&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-row">
+    <a href="#top" class="brand">
+      <span class="brand-star" aria-hidden="true">✦</span>
+      Wayfinder
+    </a>
+    <nav class="main-nav" id="mainNav">
+      <a href="#about" data-nav>About</a>
+      <a href="#courses" data-nav>Courses</a>
+      <a href="#path" data-nav>Curriculum</a>
+      <a href="#enroll" data-nav>Enroll</a>
+    </nav>
+    <a href="#enroll" class="btn btn-small header-cta">Start Learning</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <canvas id="starfield" class="starfield-canvas" aria-hidden="true"></canvas>
+    <div class="wrap hero-content">
+      <p class="eyebrow">A self-paced online school &nbsp;·&nbsp; est. 2021</p>
+      <h1>Before GPS,<br>the sky <em>was</em> the map.</h1>
+      <p class="hero-sub">Wayfinder teaches you to find your way by starlight — the same methods sailors, desert traders, and Polynesian navigators used for thousands of years, taught through video, live sessions, and your own two eyes.</p>
+      <div class="hero-actions">
+        <a href="#courses" class="btn btn-primary">Browse courses</a>
+        <a href="#about" class="btn btn-ghost">Why learn this way</a>
+      </div>
+      <p class="hero-hint">Move your cursor — those aren't decorative. <span class="hint-arrow">↴</span></p>
+    </div>
+    <svg class="hero-divider" viewBox="0 0 1440 50" preserveAspectRatio="none"><path d="M0 25 C 360 0, 1080 50, 1440 25 L1440 50 L0 50 Z"></path></svg>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <div class="wrap about-grid">
+      <div class="about-copy">
+        <p class="eyebrow">01 — Why This Way</p>
+        <h2>You don't need a telescope. You need forty minutes and a clear patch of sky.</h2>
+        <p>Most astronomy courses start with equipment. We start with your naked eye, because that's how every navigational tradition on Earth actually began. Once you can find Polaris without an app, everything else — planispheres, star charts, celestial navigation math — starts to make sense instead of feeling like memorization.</p>
+        <p>Every course is built around one real skill: naming what's overhead tonight, plotting a course by starlight, or reading a long-exposure photo of the Milky Way. No filler modules.</p>
+      </div>
+      <div class="about-stats">
+        <div class="stat-card">
+          <span class="stat-num">14,000+</span>
+          <span class="stat-label">learners across 61 countries</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">6</span>
+          <span class="stat-label">courses, each shippable in under 6 weeks</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">0</span>
+          <span class="stat-label">telescopes required to begin</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ COURSES ============ -->
+  <section class="courses" id="courses">
+    <div class="wrap">
+      <p class="eyebrow center">02 — Courses</p>
+      <h2 class="center">Pick your route in</h2>
+      <div class="course-grid">
+        <article class="course-card">
+          <span class="course-tag">Beginner</span>
+          <h3>Naked-Eye Astronomy</h3>
+          <p>Learn 20 constellations, the phases of the moon, and how to star-hop across the sky using nothing but your eyes and a red-light torch.</p>
+          <div class="course-meta">
+            <span>4 weeks</span><span>·</span><span>No equipment</span>
+          </div>
+          <a href="#enroll" class="course-link">Enroll — ₹2,400 →</a>
+        </article>
+        <article class="course-card course-featured">
+          <span class="course-tag">Most enrolled</span>
+          <h3>Celestial Navigation</h3>
+          <p>The methods that guided ships for centuries: using a sextant, the North Star, and a nautical almanac to fix your position without any electronics.</p>
+          <div class="course-meta">
+            <span>6 weeks</span><span>·</span><span>Sextant provided</span>
+          </div>
+          <a href="#enroll" class="course-link">Enroll — ₹5,800 →</a>
+        </article>
+        <article class="course-card">
+          <span class="course-tag">Intermediate</span>
+          <h3>Astrophotography Basics</h3>
+          <p>Long exposures, star trails, and Milky Way shots — shot entirely on a phone or entry-level DSLR, no tracking mount needed.</p>
+          <div class="course-meta">
+            <span>5 weeks</span><span>·</span><span>Any camera</span>
+          </div>
+          <a href="#enroll" class="course-link">Enroll — ₹3,600 →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CURRICULUM PATH ============ -->
+  <section class="path" id="path">
+    <div class="wrap">
+      <p class="eyebrow center">03 — How a Course Runs</p>
+      <h2 class="center">Same shape, every time</h2>
+      <ol class="path-steps">
+        <li>
+          <span class="path-index">RA 00h</span>
+          <div>
+            <h3>Watch, at your own pace</h3>
+            <p>Short video lessons — 12 minutes or less — you can rewatch the same night you go outside to try it.</p>
+          </div>
+        </li>
+        <li>
+          <span class="path-index">RA 06h</span>
+          <div>
+            <h3>Go outside and look up</h3>
+            <p>Every module ends with a field task: find this star, log that phase, plot this bearing. The sky is the homework.</p>
+          </div>
+        </li>
+        <li>
+          <span class="path-index">RA 12h</span>
+          <div>
+            <h3>Bring it to live office hours</h3>
+            <p>Weekly video calls with an instructor to check your star charts, troubleshoot your sextant reading, or just ask what that bright thing was.</p>
+          </div>
+        </li>
+        <li>
+          <span class="path-index">RA 18h</span>
+          <div>
+            <h3>Finish with a real output</h3>
+            <p>A completed star chart, a logged fix, or a printed astrophoto — something you made, not a quiz score.</p>
+          </div>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ============ ENROLL ============ -->
+  <section class="enroll" id="enroll">
+    <div class="wrap enroll-grid">
+      <div class="enroll-copy">
+        <p class="eyebrow">04 — Enroll</p>
+        <h2>Clear skies don't wait for a syllabus.</h2>
+        <p>Tell us which course you're circling and we'll send the syllabus, the next start date, and what (if anything) you need to buy.</p>
+        <ul class="enroll-details">
+          <li><strong>Next cohort</strong><span>Starts the first Monday of every month</span></li>
+          <li><strong>Format</strong><span>Self-paced video + weekly live office hours</span></li>
+          <li><strong>Email</strong><span>hello@wayfinder.school</span></li>
+        </ul>
+      </div>
+      <form class="enroll-form" id="enrollForm" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" autocomplete="name" required>
+          <span class="field-error" data-error-for="name"></span>
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" autocomplete="email" required>
+          <span class="field-error" data-error-for="email"></span>
+        </div>
+        <div class="field">
+          <label for="course">Course</label>
+          <select id="course" name="course">
+            <option value="naked-eye">Naked-Eye Astronomy</option>
+            <option value="celestial-nav">Celestial Navigation</option>
+            <option value="astrophoto">Astrophotography Basics</option>
+            <option value="unsure">Not sure yet</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="message">Anything we should know?</label>
+          <textarea id="message" name="message" rows="4" placeholder="Optional — your city helps us tell you what's visible tonight."></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Request the syllabus</button>
+        <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-row">
+    <span>© <span id="year"></span> Wayfinder Sky School. Best viewed after dark.</span>
+    <div class="footer-links">
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </div>
+</footer>
+
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<script src="script.js"></script>
+</body>
+</html>
